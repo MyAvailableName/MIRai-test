@@ -1,0 +1,11 @@
+torch>=2.2.0
+transformers>=4.40.0
+datasets>=2.18.0
+evaluate
+tqdm
+matplotlib
+pandas
+peft>=0.10.0
+trl>=0.8.0
+torchao
+bitsandbytes
